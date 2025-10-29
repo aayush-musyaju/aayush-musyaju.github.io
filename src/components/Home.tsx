@@ -1,7 +1,6 @@
 import { useEffect } from "react";
-import { BsLinkedin, BsGithub, BsTwitter } from "react-icons/bs";
+import { BsLinkedin, BsGithub } from "react-icons/bs";
 
-import { ImFacebook } from "react-icons/im";
 import { HiMail } from "react-icons/hi";
 import { IoLocationSharp } from "react-icons/io5";
 import { changePageState, Page } from "../Interfaces";
