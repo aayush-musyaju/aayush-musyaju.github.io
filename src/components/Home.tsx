@@ -32,7 +32,7 @@ const Home = ({ setCurrentPage }: changePageState) => {
           Hey,<br></br>I'm Aayush musyaju
         </div>
         <div className="home__right__icons">
-          <a href="https://github.com/siki-aayush" className="home__github">
+          <a href="https://github.com/aayush-musyaju" className="home__github">
             <BsGithub className="icon_test" />
             {
               //<FiGithub className="icon_test" fill="#000000b8" />

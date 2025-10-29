@@ -7,39 +7,16 @@ import { SiReactos } from "react-icons/si";
 import ProjectCard from "./ProjectCard";
 import { repository, changePageState, Page } from "../Interfaces";
 
-//const endpoint = "https://api.github.com/graphql";
-//const KEY = "bearer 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";
-//const PROJECTS_QUERY = `
-//{
-//  user(login: "siki-aayush") {
-//    repositories(first: 60, privacy: PUBLIC)  {
-//      nodes {
-//        name
-//        description
-//        url
-//        languages(first: 20) {
-//          nodes {
-//            name
-//            color
-//          }
-//        }
-//      }
-//    }
-//  }
-//}
-//`;
-
 const Projects = ({ setCurrentPage }: changePageState) => {
   useEffect(() => setCurrentPage(Page.projects), [setCurrentPage]);
   const { data, isLoading, error } = useQuery<repository[], Error>(
     "repos",
     async () => {
       const all_data = await axios({
-        url: "https://api.github.com/users/siki-aayush/repos",
+        url: "https://api.github.com/users/aayush-musyaju/repos",
         method: "GET",
         headers: {
           Accept: "application/vnd.github.v3+json",
-          //Authorization: ",
         },
       }).then((resp) => resp.data);
 
@@ -61,41 +38,11 @@ const Projects = ({ setCurrentPage }: changePageState) => {
       );
 
       return process_data;
-      //return axios({
-      //    url: endpoint,
-      //    method: "POST",
-      //    headers: {
-      //        Authorization: KEY,
-      //    },
-      //    data: {
-      //        query: PROJECTS_QUERY,
-      //    },
-      //}).then((response) => {
-      //    console.log(response.data.data.user.repositories.nodes);
-      //    return response.data.data.user.repositories.nodes;
-      //});
     }
   );
 
   if (isLoading) return <SiReactos className="projects__spinner" />;
   if (error) return <div>{error.message}</div>;
-  //return <SiReactos className="projects__spinner" />;
-
-  //const fetchData = async () => {
-  //    await axios({
-  //        url: endpoint,
-  //        method: "POST",
-  //        headers: {
-  //            Authorization: KEY,
-  //        },
-  //        data: {
-  //            query: PROJECTS_QUERY,
-  //        },
-  //    }).then((response) => {
-  //        setIsLoading(false);
-  //        setRepos(response.data.data.user.repositories.nodes);
-  //    });
-  //};
 
   return (
     <div className="projects flex flex-c flex-ac">
