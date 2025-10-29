@@ -12,26 +12,13 @@ const About = ({ setCurrentPage }: changePageState) => {
       <div className="about__description">
         <h2 className="about__description__heading">About</h2>
         <p className="about__description__p">
-          Hi 👋, I'm Aayush Musyaju. Currently, I am a computer engineering
-          undergrad. My passion and curiosity for computers led me to pursue my
-          bachelor's in computer engineering. During my bachelors, I fell in
-          love with programming and learning new things every day. I enjoy
-          confronting challenges, devising solutions, and developing products
-          that will help people in their daily lives. My interests do not stop
-          there. I am also interested in deep learning and cyber security.
-          Basically, I am interested in everything related to computers 🤣.  
-          <br />
-          <br />
-          Apart from the technical stuff, I love reading manga and watching
-          anime. I also enjoy making sketches of anime characters.
-          {
-            //<br />
-            //<br />
-            //I'm a Product Designer and visual thinker passionate about
-            //humanizing tech experiences and creating thoughtful products
-            //for community and well being. Best paired with this
-            //playlist.
-          }
+         Hi 👋, I'm Aayush Musyaju. I am a computer engineering graduate driven by a deep passion and curiosity for technology. My journey began with a fascination for computers, inspiring me to pursue a bachelor's degree in computer engineering. Throughout my studies, I discovered a love for programming and the excitement of learning something new every day.
+         <br />
+         <br />
+         I thrive on tackling challenges, crafting innovative solutions, and building products that make a meaningful impact in people's lives. My interests span a wide range of computer-related fields, including deep learning and cybersecurity. I'm genuinely captivated by everything connected to computers.
+         <br />
+         <br />
+         Beyond the technical realm, I enjoy reading manga, watching anime, and sketching anime characters in my free time.
         </p>
       </div>
     </div>
