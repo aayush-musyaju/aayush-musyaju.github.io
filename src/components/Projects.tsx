@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { useQuery } from "react-query";
+import { useQuery } from "@tanstack/react-query";
 import axios from "axios";
 
 import { SiReactos } from "react-icons/si";
@@ -10,7 +10,7 @@ import { repository, changePageState, Page } from "../Interfaces";
 const Projects = ({ setCurrentPage }: changePageState) => {
   useEffect(() => setCurrentPage(Page.projects), [setCurrentPage]);
   const { data, isLoading, error } = useQuery<repository[], Error>(
-    "repos",
+    ["repos"],
     async () => {
       const all_data = await axios({
         url: "https://api.github.com/users/aayush-musyaju/repos",
