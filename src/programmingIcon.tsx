@@ -53,7 +53,7 @@ const insertIcon = (lang: string) => {
                 />
             );
 
-        case "scss" || "sass":
+        case "scss":
             return (
                 <FaSass
                     size="22px"
